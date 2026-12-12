@@ -100,3 +100,10 @@ Designed and implemented all 11 UI pages including the seat-selection grid and m
 - Add proper authentication with hashed passwords and sessions
 - Move seat inventory server-side to prevent double-booking
 - Extract repeated markup into components rather than duplicating across pages
+
+---
+
+### Author
+
+**Pranav Machireddy** — B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham  
+[Portfolio](https://pranav-machireddy.netlify.app) · [LinkedIn](https://www.linkedin.com/in/pranav-machireddy-554163311) · [GitHub](https://github.com/Pranava-M)
