@@ -60,7 +60,7 @@ All state lives in `localStorage` under four keys:
 
 ## Installation
 
-**Prerequisites:** Node.js v18 or newer.
+**Prerequisites:** Node.js 20 or newer. The app runs on Electron 45.
 
 ```bash
 git clone https://github.com/Pranava-M/MovieBooking.git
@@ -73,6 +73,12 @@ To build a distributable Windows executable:
 
 ```bash
 npm run dist
+```
+
+To check that every page loads without script errors (this launches the real app):
+
+```bash
+npm test
 ```
 
 ---
