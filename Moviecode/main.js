@@ -6,7 +6,8 @@ app.whenReady().then(() => {
     width: 2240,
     height: 1400,
     webPreferences: {
-      nodeIntegration: true,
+      contextIsolation: true,
+      nodeIntegration: false,
     },
   });
   mainWindow.loadFile('TS Home.html'); // Load the default home page

@@ -1,14 +1,18 @@
 {
-  "name": "my-electron-app",
+  "name": "ticketspot",
   "version": "1.0.0",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
     "pack": "electron-builder --dir",
-    "dist": "electron-builder --win --x64"
+    "dist": "electron-builder --win --x64",
+    "test": "node test/smoke.js"
   },
   "devDependencies": {
-    "electron": "^latest_version",
-    "electron-builder": "^latest_version"
-  }
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.66.0"
+  },
+  "description": "TicketSpot: desktop app for booking cinema seats and reserving restaurant tables",
+  "author": "Pranav Machireddy"
 }
